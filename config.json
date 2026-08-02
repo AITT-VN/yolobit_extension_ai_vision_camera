@@ -1,0 +1,12 @@
+{
+  "name": "AI Vision Camera ",
+  "description": "Thư viện AI Vision Camera cho Yolo:Bit",
+  "libs": ["camera_ai_robot.py"],
+  "blocks": ["definition.js"],
+  "toolbox": "toolbox.xml",
+  "languages": {
+    "en": "en.js",
+    "vi": "vi.js"
+  },
+  "poster": "poster.png"
+}

@@ -1,0 +1,24 @@
+<xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">
+  <category id="camera_ai_robot" name="AI Vision Camera" colour="#68990d" icon="camera">
+
+    <label text="{{AICAMV2_GRP_CONNECT}}" web-class="blockLabelStyle"></label>
+    <block type="camera_ai_init"/>
+
+    <label text="{{AICAMV2_GRP_FACE}}" web-class="blockLabelStyle"></label>
+    <block type="camera_ai_face_known"/>
+    <block type="camera_ai_face_unknown"/>
+
+    <label text="{{AICAMV2_GRP_COLOR}}" web-class="blockLabelStyle"></label>
+    <block type="camera_ai_color_name"/>
+    <block type="camera_ai_is_color"/>
+
+    <label text="{{AICAMV2_GRP_STREAM}}" web-class="blockLabelStyle"></label>
+    <block type="camera_ai_class"/>
+    <block type="camera_ai_class_conf"/>
+    <block type="camera_ai_is_class"/>
+
+    <label text="{{AICAMV2_GRP_QR}}" web-class="blockLabelStyle"></label>
+    <block type="camera_ai_qr"/>
+
+  </category>
+</xml>
